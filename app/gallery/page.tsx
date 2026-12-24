@@ -218,7 +218,7 @@ export default function GalleryPage() {
 				>
 					<div className="mb-10 text-center">
 						<p className="font-mono text-[11px] uppercase tracking-widest text-white/50">
-							Fabrice &amp; Leslie
+							Fabrice &amp; Chantal
 						</p>
 						<h1 className="mt-2 font-serif text-3xl sm:text-4xl tracking-tight text-white">
 							Nos <span className="italic">souvenirs</span>

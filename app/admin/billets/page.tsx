@@ -175,7 +175,7 @@ export default function AdminBilletsPage() {
 							<span className="italic">Admin</span> billetterie
 						</h1>
 						<p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">
-							Mariage de Fabrice et Leslie — gestion des invités
+							Mariage de Fabrice et Chantal — gestion des invités
 						</p>
 					</div>
 				</div>

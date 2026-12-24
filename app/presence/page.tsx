@@ -20,7 +20,7 @@ export default function PresencePage() {
 				>
 					<img
 						src="/5.jpeg"
-						alt="Leslie & Fabrice"
+						alt="Fabrice & Chantal"
 						className="h-72 w-72 rounded-full object-cover object-top sm:h-96 sm:w-96"
 					/>
 				</div>
